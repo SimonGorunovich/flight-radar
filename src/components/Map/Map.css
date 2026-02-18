@@ -1,0 +1,6 @@
+.container {
+  width: calc(80vw - 12px);
+  height: calc(100% - 70px);
+  border-radius: 12px;
+  overflow: hidden;
+}
